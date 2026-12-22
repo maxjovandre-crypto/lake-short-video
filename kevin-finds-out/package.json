@@ -1,0 +1,6 @@
+{
+  "name": "kevin-finds-out",
+  "private": true,
+  "type": "module",
+  "dependencies": { "three": "^0.180.0", "@fontsource/luckiest-guy": "^5.0.0" }
+}

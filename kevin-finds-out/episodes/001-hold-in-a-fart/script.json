@@ -1,0 +1,20 @@
+{
+  "title": "What Happens If You Hold In A Fart?",
+  "lines": [
+    {"id":"hook","who":"narrator","text":"You're on a first date, and your ass has just betrayed you.","gap":0.15},
+    {"id":"ohshit","who":"kevin","text":"Oh no. Oh, shit.","gap":0.2},
+    {"id":"hold","who":"narrator","text":"So you hold it in. Here's what that does to your body.","gap":0.2},
+    {"id":"gas","who":"narrator","text":"Gas is piling up in your colon. Nitrogen, hydrogen, carbon dioxide, and sometimes methane. Yeah. The flammable one.","gap":0.15},
+    {"id":"balloon","who":"narrator","text":"You are now a shitty little hot air balloon.","gap":0.15},
+    {"id":"fine","who":"kevin","text":"I'm fine! I'm totally fine!","gap":0.15},
+    {"id":"notfine","who":"narrator","text":"You are not fine, Kevin. You're bloated, and it hurts like hell.","gap":0.25},
+    {"id":"blood","who":"narrator","text":"But here's the messed up part. Some of that gas soaks through your gut, and into your blood.","gap":0.1},
+    {"id":"what","who":"kevin","text":"Into my what?","gap":0.15},
+    {"id":"lungs","who":"narrator","text":"Your blood carries it to your lungs. And then, you breathe it out.","gap":0.3},
+    {"id":"mouth","who":"narrator","text":"You are farting out of your damn mouth, Kevin.","gap":0.7},
+    {"id":"rest","who":"narrator","text":"And the rest? It's just waiting for you to relax.","gap":0.25},
+    {"id":"relax","who":"kevin","text":"Okay. I think it's gone.","gap":2.6},
+    {"id":"normal","who":"narrator","text":"Most people fart ten to twenty times a day. So just let it go, you stubborn bastard.","gap":0.35},
+    {"id":"twist","who":"date","text":"Oh, thank fuck. I've been holding mine for an hour.","gap":1.6}
+  ]
+}
