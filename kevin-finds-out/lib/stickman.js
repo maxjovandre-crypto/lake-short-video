@@ -63,6 +63,7 @@ export class Stickman {
     this.mouth = mesh(SPH, this.black, h, [0, -.135, .315], .05);
     this.tongue = mesh(SPH, glossy(0xe8505b), h, [0, -.16, .33], .03);
     this.smile = mesh(SMILE, this.black, h, [0, -.12, .325], .08);
+    this.bags = [-1, 1].map((s) => mesh(SMILE, glossy(0x8d6fa8), h, [s * .125, -.035, .338], [.062, .035, .05], [.1, 0, Math.PI]));
     this.sweat = [0, 1, 2].map(() => mesh(SPH, glossy(0x58c4ff, { roughness: .1 }), h));
     if (tie) {
       this.tie = new THREE.Group(); this.g.add(this.tie);
@@ -121,6 +122,7 @@ export class Stickman {
       e.position.y = .05; e.position.x = Math.sign(e.position.x) * .125 + (p.lookX ?? 0) * .05;
       e.position.y += (p.lookY ?? 0) * .05;
     }
+    this.bags.forEach((m) => (m.visible = !!p.bags));
     const br = p.brow ?? 0; // + worried, - angry
     this.brows.forEach((m, i) => {
       const s = i ? 1 : -1;

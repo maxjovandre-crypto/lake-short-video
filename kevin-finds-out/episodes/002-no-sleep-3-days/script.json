@@ -1,0 +1,22 @@
+{
+  "title": "What Happens If You Don't Sleep For 3 Days?",
+  "lines": [
+    {"id":"hook","who":"narrator","text":"It's three A.M., and Kevin is about to say the dumbest shit a human can say.","gap":0.2},
+    {"id":"onemore","who":"kevin","text":"One more episode.","gap":0.3},
+    {"id":"setup","who":"narrator","text":"Three days later, his lamp is talking to him. Here's how he got there.","gap":0.25},
+    {"id":"day1","who":"narrator","text":"Day one. After twenty four hours awake, your brain works like you're drunk. Too drunk to drive.","gap":0.15},
+    {"id":"amazing","who":"kevin","text":"I feel amazing!","gap":0.15},
+    {"id":"shoe","who":"narrator","text":"That's a shoe, Kevin.","gap":0.5},
+    {"id":"day2","who":"narrator","text":"Day two. Your brain starts switching itself off. They're called microsleeps. A few seconds each, and you might not even notice.","gap":0.15},
+    {"id":"bull","who":"kevin","text":"Bullshit! I would notice.","gap":0.9},
+    {"id":"where","who":"kevin","text":"Where the hell am I?","gap":0.35},
+    {"id":"day3","who":"narrator","text":"Day three. Now you're hallucinating. You see things. You hear things.","gap":0.25},
+    {"id":"heykev","who":"lamp","text":"Hey, Kevin.","gap":0.35},
+    {"id":"knows","who":"kevin","text":"The lamp knows my name!","gap":0.15},
+    {"id":"lampno","who":"narrator","text":"The lamp does not know your name, Kevin.","gap":0.3},
+    {"id":"record","who":"narrator","text":"In nineteen sixty four, a teenager stayed up for eleven days. For a damn science fair.","gap":0.25},
+    {"id":"bed","who":"narrator","text":"You are not doing science. You are watching cartoons. Go to bed, dumbass.","gap":0.2},
+    {"id":"night","who":"kevin","text":"Fine. Good night.","gap":1.5},
+    {"id":"twist","who":"lamp","text":"Thank fuck. I thought he'd never shut up.","gap":1.1}
+  ]
+}

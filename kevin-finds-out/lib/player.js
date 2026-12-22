@@ -26,7 +26,7 @@ const out = document.createElement('canvas'); out.width = W; out.height = H; doc
 const x = out.getContext('2d');
 
 // captions: up to 3 words at a time, the current word pops, swearing goes red
-const SWEAR = /^(ass|shit\w*|hell|damn|bastard|fuck\w*)$/, COLOR = { narrator: '#ffe14d', kevin: '#6fe3ff', date: '#ff9bc8' };
+const SWEAR = /^(ass|dumbass|bullshit|shit\w*|hell|damn|bastard|fuck\w*)$/, COLOR = { narrator: '#ffe14d', kevin: '#6fe3ff', date: '#ff9bc8', lamp: '#ffb84d' };
 const chunks = timing.lines.flatMap((l) => {
   const o = []; let c = [];
   l.words.forEach((w, i) => { c.push(w); const chars = c.reduce((n, k) => n + k[0].length + 1, 0); const nx = l.words[i + 1]; if (!nx || c.length === 3 || /[.,!?]$/.test(w[0]) || chars + nx[0].length > 15) { o.push({ who: l.who, words: c, a: c[0][1], b: nx ? w[2] : w[2] + .12 }); c = []; } });
