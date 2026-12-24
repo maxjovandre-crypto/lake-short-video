@@ -1,0 +1,173 @@
+{
+ "title": "In This Town, Everybody Skips Leg Day",
+ "lines": [
+  {
+   "id": "rule",
+   "who": "story",
+   "text": "In this town, everybody skips leg day.",
+   "gap": 0.12
+  },
+  {
+   "id": "except",
+   "who": "story",
+   "text": "Except me.",
+   "gap": 0.2
+  },
+  {
+   "id": "dave",
+   "who": "story",
+   "text": "Big Dave has arms like fridges. Yesterday, a bird landed on him, and he fell over.",
+   "gap": 0.45
+  },
+  {
+   "id": "mayor",
+   "who": "story",
+   "text": "The mayor hasn't used stairs in fifteen years.",
+   "gap": 0.15
+  },
+  {
+   "id": "laugh",
+   "who": "story",
+   "text": "They all laughed at me. So every night, I trained.",
+   "gap": 0.2
+  },
+  {
+   "id": "a1",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.22
+  },
+  {
+   "id": "a2",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.22
+  },
+  {
+   "id": "a3",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.3
+  },
+  {
+   "id": "day10",
+   "who": "story",
+   "text": "Day ten. My legs ripped my damn shorts.",
+   "gap": 0.35
+  },
+  {
+   "id": "day50",
+   "who": "story",
+   "text": "Day fifty. I couldn't fit in my own house.",
+   "gap": 0.2
+  },
+  {
+   "id": "b1",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.16
+  },
+  {
+   "id": "b2",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.16
+  },
+  {
+   "id": "b3",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.3
+  },
+  {
+   "id": "meteor",
+   "who": "story",
+   "text": "Then a giant meteor came to kill everybody.",
+   "gap": 0.15
+  },
+  {
+   "id": "flex",
+   "who": "story",
+   "text": "Dave flexed at it.",
+   "gap": 0.25
+  },
+  {
+   "id": "noshit",
+   "who": "story",
+   "text": "The meteor did not give a shit.",
+   "gap": 0.25
+  },
+  {
+   "id": "jump",
+   "who": "mayor",
+   "text": "Somebody jump up there!",
+   "gap": 0.15
+  },
+  {
+   "id": "cant",
+   "who": "story",
+   "text": "But nobody in this town can jump.",
+   "gap": 0.35
+  },
+  {
+   "id": "me",
+   "who": "story",
+   "text": "Except me.",
+   "gap": 0.35
+  },
+  {
+   "id": "c1",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.3
+  },
+  {
+   "id": "c2",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.3
+  },
+  {
+   "id": "c3",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 1.0
+  },
+  {
+   "id": "kick",
+   "who": "story",
+   "text": "I kicked that bastard back to space.",
+   "gap": 0.5
+  },
+  {
+   "id": "now",
+   "who": "story",
+   "text": "Now, in this town, nobody skips leg day.",
+   "gap": 0.4
+  },
+  {
+   "id": "jar",
+   "who": "dave",
+   "text": "Can anybody open this fucking jar?",
+   "gap": 1.1
+  },
+  {
+   "id": "d1",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.45
+  },
+  {
+   "id": "d2",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.45
+  },
+  {
+   "id": "d3",
+   "who": "huss",
+   "text": "Huss!",
+   "gap": 0.7
+  }
+ ]
+}

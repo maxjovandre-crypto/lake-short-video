@@ -85,7 +85,7 @@ export class Stickman {
     m.quaternion.setFromUnitVectors(UP, d.divideScalar(l));
   }
 
-  limb(n, a, b, L, pole) {
+  limb(n, a, b, L, pole, w = 1) {
     const o = this.limbs[n];
     const d = b.clone().sub(a);
     if (d.length() > 2 * L) b = a.clone().add(d.setLength(2 * L));
@@ -94,7 +94,9 @@ export class Stickman {
     const p = V(pole); p.addScaledVector(dir, -p.dot(dir)).normalize();
     const half = a.distanceTo(b) / 2;
     const j = mid.addScaledVector(p, Math.sqrt(Math.max(0, L * L - half * half)));
-    this.bone(o.a, a, j, o.r); this.bone(o.b, j, b, o.r);
+    const R = o.r * w; // w > 1: somebody has been training
+    this.bone(o.a, a, j, R); this.bone(o.b, j, b, lerp(o.r, R, .72));
+    o.j.scale.setScalar(R); o.s.scale.setScalar(R); o.e.scale.setScalar(lerp(o.r, R, .72) * (w > 1 ? 1.25 : 1.5));
     o.j.position.copy(j); o.e.position.copy(b); o.s.position.copy(a);
   }
 
@@ -109,8 +111,9 @@ export class Stickman {
     this.belly.scale.set(.1 + b * .4, .16 + b * .36, .1 + b * .4);
     this.limb('armL', chest.clone().add(V([-.09, -.02, 0])), V(p.hl ?? [-.4, .95, .1]), .37, p.poleArm ?? [-1, -.6, -.4]);
     this.limb('armR', chest.clone().add(V([.09, -.02, 0])), V(p.hr ?? [.4, .95, .1]), .37, p.poleArm ? [-p.poleArm[0], p.poleArm[1], p.poleArm[2]] : [1, -.6, -.4]);
-    this.limb('legL', hip.clone().add(V([-.07, 0, 0])), V(p.fl ?? [-.2, .1, 0]), .47, p.poleLeg ?? [-.15, .3, 1]);
-    this.limb('legR', hip.clone().add(V([.07, 0, 0])), V(p.fr ?? [.2, .1, 0]), .47, p.poleLeg ?? [.15, .3, 1]);
+    const lw = p.legW ?? 1, hx = .07 + .055 * (lw - 1), pl = p.poleLeg;
+    this.limb('legL', hip.clone().add(V([-hx, 0, 0])), V(p.fl ?? [-.2, .1, 0]), .47, pl ?? [-.15, .3, 1], lw);
+    this.limb('legR', hip.clone().add(V([hx, 0, 0])), V(p.fr ?? [.2, .1, 0]), .47, pl ? [-pl[0], pl[1], pl[2]] : [.15, .3, 1], lw);
 
     const h = this.head;
     h.position.copy(head);

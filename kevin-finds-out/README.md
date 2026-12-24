@@ -21,6 +21,7 @@ Faceless 3D stickman explainers. One question, one minute or less, Kevin suffers
 
 1. What Happens If You Hold In A Fart?
 2. What Happens If You Don't Sleep For 3 Days? (first appearance of the Lamp)
+3. In This Town, Everybody Skips Leg Day (the "huss huss huss" trend, with the blocky town and Big Dave)
 
 ## Next 11 episodes
 
@@ -28,17 +29,17 @@ Check each fact against two good sources before recording.
 
 | # | Title | How Kevin suffers |
 |---|---|---|
-| 3 | What Happens If You Swallow Gum? | His stomach staff file a complaint |
-| 4 | Why Do Your Balls Hang Outside? | An air-conditioning engineer explains |
-| 5 | What Happens If You Never Shower Again? | Bacteria build a city on him |
-| 6 | What Happens If You Eat Nothing But Noodles? | His organs go on strike |
-| 7 | Why Does Your Stomach Growl In Silent Rooms? | It happens at a funeral |
-| 8 | What Happens If You Fall Into A Black Hole? | Kevin gets very, very long |
-| 9 | What Happens If You Drink Seawater? | His kidneys resign |
-| 10 | Why Does Being Nervous Make You Poop? | Job interview |
-| 11 | What Happens If You Sneeze With Your Eyes Open? | He tests the myth |
-| 12 | What Happens If The Earth Stops Spinning For 1 Second? | Kevin does not stop |
-| 13 | Why Can't You Tickle Yourself? | It gets awkward on a bus |
+| 4 | What Happens If You Swallow Gum? | His stomach staff file a complaint |
+| 5 | Why Do Your Balls Hang Outside? | An air-conditioning engineer explains |
+| 6 | What Happens If You Never Shower Again? | Bacteria build a city on him |
+| 7 | What Happens If You Eat Nothing But Noodles? | His organs go on strike |
+| 8 | Why Does Your Stomach Growl In Silent Rooms? | It happens at a funeral |
+| 9 | What Happens If You Fall Into A Black Hole? | Kevin gets very, very long |
+| 10 | What Happens If You Drink Seawater? | His kidneys resign |
+| 11 | Why Does Being Nervous Make You Poop? | Job interview |
+| 12 | What Happens If You Sneeze With Your Eyes Open? | He tests the myth |
+| 13 | What Happens If The Earth Stops Spinning For 1 Second? | Kevin does not stop |
+| 14 | Why Can't You Tickle Yourself? | It gets awkward on a bus |
 
 ## Make an episode
 

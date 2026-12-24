@@ -8,7 +8,11 @@ HERE = pathlib.Path(__file__).resolve().parent
 CAST = {"narrator": dict(sid=16, speed=1.12, pitch=1.0),   # am_michael
         "kevin":    dict(sid=18, speed=0.95, pitch=1.17),  # am_puck
         "date":     dict(sid=3,  speed=1.0,  pitch=1.0),
-        "lamp":     dict(sid=26, speed=1.0,  pitch=0.92)}   # af_heart
+        "lamp":     dict(sid=26, speed=1.0,  pitch=0.92),
+        "story":    dict(sid=18, speed=1.0,  pitch=1.13),   # Kevin telling the story, fast
+        "huss":     dict(sid=11, speed=0.95, pitch=1.1),   # Kevin, out of breath
+        "dave":     dict(sid=11, speed=1.0,  pitch=0.9),
+        "mayor":    dict(sid=25, speed=1.1,  pitch=1.08)}   # af_heart
 tts = so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(
     kokoro=so.OfflineTtsKokoroModelConfig(model=str(m/"model.onnx"), voices=str(m/"voices.bin"),
         tokens=str(m/"tokens.txt"), data_dir=str(m/"espeak-ng-data"), dict_dir=str(m/"dict"),
