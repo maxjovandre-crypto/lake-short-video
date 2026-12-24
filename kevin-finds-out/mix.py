@@ -43,5 +43,5 @@ mix = np.tanh(mix * 1.1); mix[-int(.04*SR):] *= np.linspace(1, 0, int(.04*SR))
 sf.write(b/"mix.wav", np.stack([mix, mix], 1), SR)
 out = ep/f"{ep.name}.mp4"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", str(b/"parts.txt"), "-i", str(b/"mix.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-  "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-2:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)], check=True)
+  "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.8:level=false", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)], check=True)
 print(out)
